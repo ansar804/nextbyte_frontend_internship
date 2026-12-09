@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Table - Interactive</title>
+  <link rel="stylesheet" href="week4.css">
+</head>
+<body>
+
+  <!-- 1. Responsive Navigation with Mobile Menu & Theme Toggle -->
+  <nav class="navbar">
+    <div class="logo">NextByte</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">🌙 Dark Mode</button>
+      <button id="menuToggle" class="menu-btn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- Pricing Section with Interactive Tabs -->
+  <section id="pricing" class="container">
+    <h1>Our Pricing</h1>
+
+    <!-- 2. Billing Cycle Tabs -->
+    <div class="billing-tabs">
+      <button class="tab-btn active" data-billing="monthly">Monthly</button>
+      <button class="tab-btn" data-billing="yearly">Yearly (Save 20%)</button>
+    </div>
+
+    <div class="pricing">
+      <div class="plan">
+        <h2>Basic</h2>
+        <p>✔ 5 Projects</p>
+        <p>✔ Basic Support</p>
+        <p>✔ Community Access</p>
+        <div class="price" data-monthly="$9/mo" data-yearly="$7/mo">$9/mo</div>
+        <a href="#contact" class="btn select-plan" data-plan="Basic">Choose</a>
+      </div>
+
+      <div class="plan">
+        <h2>Pro</h2>
+        <p>✔ 15 Projects</p>
+        <p>✔ Priority Support</p>
+        <p>✔ Premium Features</p>
+        <div class="price" data-monthly="$29/mo" data-yearly="$23/mo">$29/mo</div>
+        <a href="#contact" class="btn select-plan" data-plan="Pro">Choose</a>
+      </div>
+
+      <div class="plan">
+        <h2>Enterprise</h2>
+        <p>✔ Unlimited Projects</p>
+        <p>✔ 24/7 Support</p>
+        <p>✔ Advanced Tools</p>
+        <div class="price" data-monthly="$99/mo" data-yearly="$79/mo">$99/mo</div>
+        <a href="#contact" class="btn select-plan" data-plan="Enterprise">Choose</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FAQ Accordion Section -->
+  <section id="faq" class="container faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <button class="faq-question">Can I upgrade or downgrade my plan anytime? <span>+</span></button>
+      <div class="faq-answer">
+        <p>Yes, you can switch between Basic, Pro, and Enterprise plans at any time without losing your projects.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Do you offer a free trial? <span>+</span></button>
+      <div class="faq-answer">
+        <p>Every plan includes a 14-day free trial with full access to all features before you are billed.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">What payment methods are supported? <span>+</span></button>
+      <div class="faq-answer">
+        <p>We accept all major credit/debit cards, PayPal, and direct bank transfers for Enterprise accounts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Contact Form with Validation -->
+  <section id="contact" class="container contact-section">
+    <h2>Get Started / Contact Us</h2>
+    <form id="contactForm" class="contact-form" novalidate>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name">
+        <small class="error-msg" id="nameError"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <small class="error-msg" id="emailError"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Tell us about your project or selected plan..."></textarea>
+        <small class="error-msg" id="messageError"></small>
+      </div>
+
+      <button type="submit" class="btn submit-btn">Send Inquiry</button>
+      <div id="formFeedback" class="form-feedback"></div>
+    </form>
+  </section>
+
+  <script src="week4.js"></script>
+</body>
+</html>
