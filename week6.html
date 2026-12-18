@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ansar.dev - Accessible & Quality Checked (Week 6)</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="week6.css">
+</head>
+<body>
+
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#main-content" class="logo">Ansar.dev</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-outline" type="button" aria-pressed="false">
+          Dark Mode
+        </button>
+        <button id="menuToggle" class="menu-btn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / About Section -->
+    <section id="about" class="container hero">
+      <h1>Frontend Web Developer Portfolio</h1>
+      <p class="lead">
+        Built with semantic HTML, responsive CSS, and accessible JavaScript for NextByte Studio Internship (Week 6).
+      </p>
+      <a href="#projects" class="btn-primary">View Projects</a>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container">
+      <h2>Featured Internship Projects</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Week 3: Responsive Layout</h3>
+          <p>A mobile-first landing page built using CSS Flexbox, Grid, and media queries for desktop, tablet, and mobile viewports.</p>
+          <a href="#contact" class="card-link" aria-label="Inquire about Week 3 Responsive Layout project">Learn More</a>
+        </article>
+
+        <article class="card">
+          <h3>Week 4: Interactive UI</h3>
+          <p>Interactive pricing table with billing tabs, FAQ accordion, dark/light theme switch, and client-side form validation.</p>
+          <a href="#contact" class="card-link" aria-label="Inquire about Week 4 Interactive UI project">Learn More</a>
+        </article>
+
+        <article class="card">
+          <h3>Week 6: Accessibility Audit</h3>
+          <p>Keyboard-friendly navigation, visible focus states, proper heading hierarchy, ARIA labels, and zero console errors.</p>
+          <a href="#contact" class="card-link" aria-label="Inquire about Week 6 Accessibility Audit project">Learn More</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Accessible Contact Form -->
+    <section id="contact" class="container contact-section">
+      <h2>Contact Me</h2>
+      <p>Have a question or feedback? Send a message using the accessible form below.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name <span class="required" aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            autocomplete="name"
+            placeholder="e.g., Ansar Khan"
+            aria-describedby="nameError"
+            required
+          >
+          <small id="nameError" class="error-msg" role="alert"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            placeholder="e.g., name@example.com"
+            aria-describedby="emailError"
+            required
+          >
+          <small id="emailError" class="error-msg" role="alert"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Write your message here (minimum 10 characters)..."
+            aria-describedby="messageError"
+            required
+          ></textarea>
+          <small id="messageError" class="error-msg" role="alert"></small>
+        </div>
+
+        <button type="submit" class="btn-primary submit-btn">Send Message</button>
+        <div id="formFeedback" class="form-feedback" aria-live="polite" role="status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ansar Khan | NextByte Studio Frontend Web Development Internship</p>
+  </footer>
+
+  <script src="week6.js"></script>
+</body>
+</html>
